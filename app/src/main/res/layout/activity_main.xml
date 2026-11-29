@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="THB Pay Auto Claim"
+            android:textColor="#F8FAFC"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvServiceStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Accessibility Service: OFF"
+            android:textColor="#F59E0B"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnEnableAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#1E293B"
+            android:text="1. Open Accessibility Settings"
+            android:textColor="#F8FAFC" />
+
+        <!-- Range Tab Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="2. Select THB Pay Range Tab"
+            android:textColor="#E2E8F0"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerRangeTab"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="#1E293B"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Custom Min / Max PKR Range -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="3. Custom Order Amount Range (PKR)"
+            android:textColor="#E2E8F0"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etMinAmount"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="#1E293B"
+                android:hint="Min PKR (e.g. 100)"
+                android:inputType="numberDecimal"
+                android:paddingHorizontal="12dp"
+                android:text="100"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#94A3B8" />
+
+            <EditText
+                android:id="@+id/etMaxAmount"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:background="#1E293B"
+                android:hint="Max PKR (e.g. 50000)"
+                android:inputType="numberDecimal"
+                android:paddingHorizontal="12dp"
+                android:text="50000"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#94A3B8" />
+        </LinearLayout>
+
+        <!-- Active Wallet Account Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="4. Select Active Wallet Account"
+            android:textColor="#E2E8F0"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerWalletAccount"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="#1E293B"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Auto-Select Account vs Manual Account Tap Mode -->
+        <Switch
+            android:id="@+id/switchAutoSelectAccount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:checked="true"
+            android:text="Auto-tap selected wallet in popup (turn OFF to tap wallet manually, then auto-OK)"
+            android:textColor="#CBD5E1"
+            android:textSize="13sp" />
+
+        <Switch
+            android:id="@+id/switchContinuousLoop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:checked="true"
+            android:text="Repeat continuously (Refresh -> Highest Order -> Claim -> OK -> Repeat)"
+            android:textColor="#CBD5E1"
+            android:textSize="13sp" />
+
+        <!-- Action Buttons -->
+        <Button
+            android:id="@+id/btnStartAutoClaim"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#C8102E"
+            android:text="START AUTO CLAIM &amp; OPEN THB PAY"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnStopAutoClaim"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#334155"
+            android:text="STOP AUTO CLAIM"
+            android:textColor="#F8FAFC" />
+
+        <TextView
+            android:id="@+id/tvLiveLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#1E293B"
+            android:padding="12dp"
+            android:text="Status: Idle. Configure range and account, then tap START."
+            android:textColor="#38BDF8"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.THBAutoClaim" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#C8102E</item>
+        <item name="colorPrimaryVariant">#9B0A22</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#F59E0B</item>
+        <item name="android:statusBarColor">#111827</item>
+    </style>
+</resources>

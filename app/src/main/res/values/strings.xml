@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">THB Pay Auto Claim</string>
+    <string name="accessibility_service_label">THB Pay Auto Claim Service</string>
+    <string name="accessibility_service_description">Automates visible THB Pay order selection based on your configured range and active wallet account.</string>
+</resources>
